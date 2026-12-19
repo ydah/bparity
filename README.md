@@ -1,11 +1,22 @@
 <div align="center">
   <h1>bparity</h1>
   <p><strong>Capture legacy Ruby behavior and verify replacement implementations</strong></p>
-  <p>
-    <a href="https://github.com/ydah/bparity/actions/workflows/main.yml"><img src="https://github.com/ydah/bparity/actions/workflows/main.yml/badge.svg" alt="CI"></a>
-    <img src="https://img.shields.io/badge/ruby-%3E%3D%203.1-ruby.svg" alt="Ruby Version">
-    <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
-  </p>
+
+<p align="center">
+  <a href="https://rubygems.org/gems/bparity"><img src="https://img.shields.io/gem/v/bparity?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/bparity"><img src="https://img.shields.io/gem/dt/bparity?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="bparity.gemspec"><img src="https://img.shields.io/badge/Ruby-3.1%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.1.0"></a>
+  <a href="https://github.com/ydah/bparity/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/bparity/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/bparity/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/bparity/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/bparity/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/bparity/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://ydah.github.io/bparity/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
+  <a href="https://github.com/ydah/bparity/issues"><img src="https://img.shields.io/github/issues/ydah/bparity?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
 </div>
 
 <p align="center">
